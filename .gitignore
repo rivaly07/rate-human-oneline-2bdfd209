@@ -1,0 +1,15 @@
+# Nothing here but the entry: main.py, README.md, LICENSE.
+
+# Program output (written to MAKEFUN_OUTPUT_DIR)
+out/
+output/
+entry.txt
+
+# Local scratch
+.scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
